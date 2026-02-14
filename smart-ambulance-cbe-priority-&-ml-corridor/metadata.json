@@ -1,0 +1,7 @@
+{
+  "name": "Smart Ambulance CBE Priority & ML Corridor",
+  "description": "AI-powered emergency corridor system specifically for Coimbatore. Features real-time ML-driven hospital rerouting based on path traffic density and junction control.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
